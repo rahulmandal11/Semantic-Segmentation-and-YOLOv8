@@ -13,22 +13,7 @@ Both labs include:
 
 ---
 
-## 📂 Repository Structure
 
-Semantic-Segmentation-and-YOLOv8-Labs/
-│
-├── Lab-3-Semantic-Segmentation-UNet/
-│   ├── Lab_3_Semantic_Segmentation_UNet.ipynb
-│   └── README.md
-│
-├── Lab-4-YOLOv8-Object-Detection/
-│   ├── Lab_4_Object_Detection_YOLOv8.ipynb
-│   └── README.md
-│
-├── requirements.txt
-└── README.md
-
----
 
 ##  Lab 3: Semantic Segmentation using U-Net
 
@@ -57,9 +42,3 @@ To perform real-time object detection on a video using a pre-trained YOLOv8 mode
 - Saving output video  
 ---
 
-## ⚙️ Installation
-
-Install all required dependencies using:
-
-```bash
-pip install -r requirements.txt
